@@ -1,0 +1,37 @@
+Notebook[{
+  Cell["RUN Surface Geodesic Plotter", "Title"],
+  Cell[
+    "Open this notebook file, then evaluate the input cell below with Shift+Enter. Do not open the .wl file directly.",
+    "Text"
+  ],
+  Cell[
+    BoxData[
+      RowBox[{
+        RowBox[{
+          "Get", "[",
+          RowBox[{
+            "FileNameJoin", "[",
+            RowBox[{"{",
+              RowBox[{
+                RowBox[{"NotebookDirectory", "[", "]"}],
+                ",",
+                "\"SurfaceGeodesicPlotter.wl\""
+              }],
+            "}"}],
+            "]"
+          }],
+          "]"
+        }],
+        ";",
+        "\n",
+        RowBox[{"SurfaceGeodesicPlotter`SurfaceGeodesicPlotterApp", "[", "]"}]
+      }]
+    ],
+    "Input",
+    InitializationCell -> True
+  ]
+},
+WindowSize -> {1300, 900},
+WindowMargins -> {{Automatic, 40}, {Automatic, 20}},
+StyleDefinitions -> "Default.nb"
+]
